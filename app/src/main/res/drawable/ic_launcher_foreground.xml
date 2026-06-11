@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Reassuring Dark Teal Outer Cross/Shield -->
+    <path
+        android:fillColor="#0F7D61"
+        android:pathData="M 44,24 L 64,24 L 64,44 L 84,44 L 84,64 L 64,64 L 64,84 L 44,84 L 44,64 L 24,64 L 24,44 L 44,44 Z" />
+    <!-- Pure White Inner Cross Accent -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 48,28 L 60,28 L 60,48 L 80,48 L 80,60 L 60,60 L 60,80 L 48,80 L 48,60 L 28,60 L 28,48 L 48,48 Z" />
+    <!-- Healing Green Center Leaf Symbol -->
+    <path
+        android:fillColor="#0F7D61"
+        android:pathData="M 54,38 Q 63,40 64,54 Q 64,66 54,68 Q 44,66 44,54 Q 45,40 54,38 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 54,38 L 54,68"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "MediQuick",
+  "description": "A very user-friendly app for villagers to order tablets and medicines, upload prescriptions, and track deliveries with warm animations and an accessible AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
